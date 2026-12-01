@@ -5,3 +5,22 @@ modules:
       registry: docker.io
       repository: mosipid/uitest-pmp-v2
       tag: 1.3.0
+
+uitestrig:
+  configmaps:
+    uitestrig:
+      apiInternalEndPoint: 'https://api-internal.sandbox.xyz.net'
+      apiEnvUser: 'api-internal.sandbox.xyz.net'
+      PmpPortalPath: 'https://pmp.sandbox.xyz.net'
+      pmpUiv2Url: 'https://pmp.sandbox.xyz.net'
+      adminPortalPath: 'https://admin.sandbox.xyz.net'
+      residentPortalPath: 'https://resident.sandbox.xyz.net'
+      ENV_ENDPOINT: https://api-internal.sandbox.xyz.net
+      ENV_TESTLEVEL: smokeAndRegression
+      TEST_URL: <test_url>  ## provide test url
+      ENV_USER: api-internal.released
+      NS: <namespace>  ## provide the namespace
+      loginlang: sin
+      push-reports-to-s3: 'yes'
+      s3-account: uitestrig
+      
