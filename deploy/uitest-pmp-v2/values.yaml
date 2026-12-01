@@ -17,9 +17,8 @@ uitestrig:
       residentPortalPath: 'https://resident.sandbox.xyz.net'
       ENV_ENDPOINT: https://api-internal.sandbox.xyz.net
       ENV_TESTLEVEL: smokeAndRegression
-      TEST_URL: <test_url>  ## provide test url
       ENV_USER: api-internal.released
-      NS: <namespace>  ## provide the namespace
+      NS: pms
       loginlang: sin
       push-reports-to-s3: 'yes'
       s3-account: uitestrig
